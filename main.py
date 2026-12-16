@@ -12,7 +12,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 
 # ================== НАСТРОЙКИ (ВШИТЫ В КОД) ==================
-BOT_TOKEN = "9057820268:AAFs6p0GSz8ALdBQbvOfK18CrgBCgaKpqwc"
+BOT_TOKEN = "9109757875:AAFLm8PjuGbNwU2eXDD4xHfcrm497bbU9CQ"
 ADMIN_ID = 8136039285
 CARD_NUMBER = "2200396157161809"
 GRAM_WALLET = "UQAMuEENN3TqprdRLsd4LjGrnLqkm2fhDXWJ9M3C61kH_kZz"
